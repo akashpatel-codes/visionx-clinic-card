@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VisionX Health Care</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem; }
+    .card { max-width: 420px; padding: 1.25rem; border: 1px solid #ddd; border-radius: 10px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>VisionX Health Care</h1>
+    <p>Optometry &amp; eye care — Medical College Road, Gorakhpur.</p>
+  </div>
+</body>
+</html>
